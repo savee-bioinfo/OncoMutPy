@@ -72,7 +72,7 @@ Open **`http://127.0.0.1:8000`** in your browser to explore genes, simulate nove
 
 ---
 
-## ## Academic Attribution and Development
+## Academic Attribution and Development
 
 OncoMutPy originated from my M.Sc. Bioinformatics thesis project, *Stand Alone Alignment ToolKit (SAATK)*, developed at **Vels Institute of Science, Technology & Advanced Studies (VISTAS), Chennai, India**, in 2024, with an initial focus on lung cancer mutation analysis.
 
