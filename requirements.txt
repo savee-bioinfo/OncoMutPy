@@ -1,0 +1,2 @@
+# OncoMutPy v4.0 runs purely on the Python 3.10+ Standard Library.
+# No third-party pip packages are required.

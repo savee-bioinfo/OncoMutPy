@@ -1,0 +1,28 @@
+# Python bytecode & virtual environments
+__pycache__/
+*.py[cod]
+*\$py.class
+.venv/
+venv/
+env/
+
+# Multi-GB genomic reference files & local SQLite indexes (rebuild via main.py --build)
+data/*.fna
+data/*.fa
+data/*.fasta
+data/*.gff
+data/*.gff3
+data/*.vcf
+data/*.vcf.gz
+data/*.db
+data/fasta/
+data/trans_per_gene.json
+data/gene_final_data.json
+data/mrna_final_data.json
+data/cds_final_data.json
+
+# Generated user exports & IDE metadata
+exports/
+.vscode/
+.idea/
+.DS_Store
